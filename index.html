@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Мини-облачная образовательная среда</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 850px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #222; }
+    h1 { border-bottom: 2px solid #0066cc; padding-bottom: 10px; }
+    .card { border: 1px solid #ddd; border-radius: 8px; padding: 16px; margin-bottom: 16px; background: #f9fbfd; }
+    .btn { display: inline-block; padding: 8px 14px; background: #0066cc; color: #fff; text-decoration: none; border-radius: 5px; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <h1>Мини-облачная образовательная среда</h1>
+  <p>Единый учебный портал для доступа к конспектам, совместной работы над отчётами и отслеживания успеваемости.</p>
+
+  <div class="card">
+    <h3>1. Облачное хранилище и совместная работа</h3>
+    <p>Лекции, задания и шаблоны лабораторных работ (Nextcloud — локальный контейнер Docker).</p>
+    <a class="btn" href="http://localhost:8080/apps/dashboard/" target="_blank">Открыть материалы курса</a>
+  </div>
+
+  <div class="card">
+    <h3>2. Мониторинг активности (ThingSpeak)</h3>
+    <p>Потоковая фиксация выполнения заданий и лабораторных показателей.</p>
+    <a class="btn" href="https://thingspeak.mathworks.com/channels/3600805" target="_blank">Перейти к мониторингу</a>
+  </div>
+
+  <div class="card">
+    <h3>3. Аналитика и журнал успеваемости (Google Sheets)</h3>
+    <p>Текущие баллы, прогресс группы и визуализация результатов.</p>
+    <a class="btn" href="https://docs.google.com/spreadsheets/d/1sbVzUe4sRwMiQIKdVEokAEWife5BWbk8MTNlQbZ_NCc/edit?usp=sharing" target="_blank">Открыть журнал оценок</a>
+  </div>
+
+  <h2>Инструкция для студента</h2>
+  <ol>
+    <li>Перейдите в раздел <b>«Облачное хранилище»</b> и скачайте конспект и задание текущей недели.</li>
+    <li>Выполните отчёт в общем документе или загрузите готовый файл в папку <code>03_Работы_студентов</code>.</li>
+    <li>Проверьте фиксацию активности в модуле <b>ThingSpeak</b> и свой итоговый рейтинг в <b>Google Sheets</b>.</li>
+  </ol>
+</body>
+</html>
